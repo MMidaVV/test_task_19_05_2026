@@ -1,0 +1,16 @@
+# Core
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# CLI
+colorama>=0.4.6
+
+# Telegram (опционально, для python -m src.telegram_bot)
+python-telegram-bot>=21.0
+
+# LLM providers (install what you use)
+openai>=1.30.0
+
+# Testing
+pytest>=8.0.0

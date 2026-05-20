@@ -1,0 +1,59 @@
+{
+  "1001": [
+    {
+      "meter_id": "CW-1001-01",
+      "type": "cold_water",
+      "description": "Холодная вода, кухня",
+      "last_reading": 250,
+      "last_reading_date": "2026-05-19"
+    },
+    {
+      "meter_id": "HW-1001-01",
+      "type": "hot_water",
+      "description": "Горячая вода, ванная",
+      "last_reading": 156.0,
+      "last_reading_date": "2026-04-01"
+    },
+    {
+      "meter_id": "EL-1001-01",
+      "type": "electricity",
+      "description": "Электроэнергия, общий",
+      "last_reading": 4521.0,
+      "last_reading_date": "2026-04-01"
+    }
+  ],
+  "1002": [
+    {
+      "meter_id": "CW-1002-01",
+      "type": "cold_water",
+      "description": "Холодная вода",
+      "last_reading": 89.0,
+      "last_reading_date": "2026-04-01"
+    },
+    {
+      "meter_id": "EL-1002-01",
+      "type": "electricity",
+      "description": "Электроэнергия",
+      "last_reading": 2100.0,
+      "last_reading_date": "2026-04-01"
+    }
+  ],
+  "1003": [
+    {
+      "meter_id": "CW-1003-01",
+      "type": "cold_water",
+      "description": "Холодная вода",
+      "last_reading": 412.0,
+      "last_reading_date": "2026-04-01"
+    }
+  ],
+  "9999": [
+    {
+      "meter_id": "CW-9999-01",
+      "type": "cold_water",
+      "description": "Холодная вода",
+      "last_reading": 0.0,
+      "last_reading_date": "2026-01-01"
+    }
+  ]
+}

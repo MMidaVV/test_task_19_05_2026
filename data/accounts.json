@@ -1,0 +1,50 @@
+{
+  "1001": {
+    "account_id": "1001",
+    "full_name": "Иванов Петр Сергеевич",
+    "address": "г. Москва, ул. Ленина, д. 10, кв. 25",
+    "balance": -1250.50,
+    "last_payment_date": "2026-04-15",
+    "tariffs": {
+      "cold_water": 45.20,
+      "hot_water": 198.50,
+      "electricity": 6.85
+    }
+  },
+  "1002": {
+    "account_id": "1002",
+    "full_name": "Сидорова Анна Михайловна",
+    "address": "г. Москва, пр-т Мира, д. 42, кв. 7",
+    "balance": 320.00,
+    "last_payment_date": "2026-05-01",
+    "tariffs": {
+      "cold_water": 45.20,
+      "hot_water": 198.50,
+      "electricity": 6.85
+    }
+  },
+  "1003": {
+    "account_id": "1003",
+    "full_name": "Козлов Дмитрий Александрович",
+    "address": "г. Москва, ул. Пушкина, д. 5, кв. 112",
+    "balance": 0.00,
+    "last_payment_date": "2026-03-28",
+    "tariffs": {
+      "cold_water": 45.20,
+      "hot_water": 198.50,
+      "electricity": 6.85
+    }
+  },
+  "9999": {
+    "account_id": "9999",
+    "full_name": "Тестовый абонент (сбой)",
+    "address": "г. Москва, ул. Тестовая, д. 1",
+    "balance": 0.00,
+    "last_payment_date": null,
+    "tariffs": {
+      "cold_water": 45.20,
+      "hot_water": 198.50,
+      "electricity": 6.85
+    }
+  }
+}
